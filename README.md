@@ -41,10 +41,10 @@ The air quality data was analyzed using data associated with India's Central Pol
 ## 📸 Dashboard Preview
 
 ### Page 1
-![Air Pollution Dashboard Page 1](Screenshots/pollution_page1.png)
+![Air Pollution Dashboard Page 1](https://github.com/aditya7-10/Air-Pollution-Project/blob/fa5666bd724c5f8826d691afe4efa2150361a3b3/Page%201.png)
 
 ### Page 2
-![Air Pollution Dashboard Page 2](Screenshots/pollution_page2.png)
+![Air Pollution Dashboard Page 2](https://github.com/aditya7-10/Air-Pollution-Project/blob/cd2fa13d988bd7e6132196fa7eab0e80ff5175a5/Page%202.png)
 
 *Replace the example image paths with the actual screenshot filenames in your repository.*
 
